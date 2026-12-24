@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Politica de confidențialitate • Haimana Radio</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --panel: #0e1628;
+      --border: rgba(148, 163, 184, 0.22);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --cyan: #22d3ee;
+      --emerald: #34d399;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 14px 56px;
+      font-family: 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif;
+      background: radial-gradient(circle at top, #13203d 0%, var(--bg) 55%) fixed;
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      color: var(--cyan);
+    }
+    .updated {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 16.5px;
+      color: #cffafe;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 4px;
+    }
+    p, li {
+      font-size: 14px;
+      color: #e2e8f0;
+    }
+    ul { padding-left: 20px; }
+    a { color: var(--emerald); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .back-link {
+      display: inline-block;
+      margin-top: 24px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      background: rgba(34, 211, 238, 0.14);
+      border: 1px solid rgba(34, 211, 238, 0.45);
+      color: var(--cyan);
+      font-size: 13px;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Politica de confidențialitate — Haimana Radio</h1>
+    <div class="updated">Ultima actualizare: 22 decembrie 2026</div>
+
+    <p>Prezenta Politică de confidențialitate explică modul în care aplicația mobilă și pagina web <strong>Haimana Radio • DJ GOP Ovidiu Studio</strong> (disponibile pe <em>haimanaradio.go.ro</em> și <em>haimanaradio.home.ro</em>) colectează, utilizează și protejează informațiile tale.</p>
+
+    <h2>1. Operator și date de contact</h2>
+    <p>Aplicația este administrată de <strong>DJ GOP Ovidiu</strong> (persoană fizică). Pentru întrebări privind confidențialitatea, solicitări de ștergere a datelor sau raportări de abuz, ne poți contacta la:</p>
+    <ul>
+      <li><strong>E-mail:</strong> <a href="mailto:radiohaimana@gmail.com">radiohaimana@gmail.com</a></li>
+      <li><strong>Telefon / WhatsApp (exclusiv pentru dedicații, preferințe muzicale și telefoane în direct):</strong> +40 766 517 650</li>
+    </ul>
+
+    <h2>2. Ce funcții oferă aplicația</h2>
+    <ul>
+      <li><strong>Haimana Radio (Pagina 1):</strong> redare stream audio live și opțional video live prin conexiuni securizate HTTPS, plus afișarea istoricului recent de piese.</li>
+      <li><strong>Player DJ (Pagina 2):</strong> player local care permite utilizatorilor să încarce și să mixeze propriile fișiere audio/video direct de pe dispozitivul lor.</li>
+      <li><strong>Chat Live:</strong> spațiu de comunitate accesat printr-o pagină web externă/Chrome Custom Tabs (<em>/chat</em>) pentru interacțiunea dintre ascultători.</li>
+    </ul>
+
+    <h2>3. Date stocate exclusiv local pe dispozitivul tău</h2>
+    <p>Pentru funcționarea Playerului DJ, aplicația folosește stocarea locală a browserului/WebView-ului (<code>localStorage</code> și <code>IndexedDB</code>) pentru a salva:</p>
+    <ul>
+      <li>playlisturile, lista de favorite, dosarele tematice, punctele Hot Cue și istoricul local de redare;</li>
+      <li>setările de egalizator (EQ), pad-uri audio personalizate, scurtături de tastatură și preferințele vizuale.</li>
+    </ul>
+    <p><strong>Fișierele tale muzicale și aceste setări rămân strict pe dispozitivul tău</strong> și nu sunt încărcate pe serverele noastre de către Playerul DJ.</p>
+
+    <h2>4. Permisiuni ale dispozitivului</h2>
+    <ul>
+      <li><strong>Acces la internet:</strong> necesar pentru ascultarea stream-ului radio live, vizualizarea transmisiilor video și accesarea chat-ului.</li>
+      <li><strong>Microfon (<code>RECORD_AUDIO</code>):</strong> solicitat opțional, doar dacă alegi să folosești funcția de microfon/talkover în Playerul DJ. Sunetul microfonului este procesat local pe dispozitiv și nu este înregistrat sau transmis pe serverele noastre fără acțiunea ta.</li>
+      <li><strong>Notificări și menținere ecran/procesor activ (<code>WAKE_LOCK</code>, <code>POST_NOTIFICATIONS</code>):</strong> folosite pentru o redare audio stabilă și afișarea controalelor media.</li>
+    </ul>
+
+    <h2>5. Date procesate în cadrul Chat Live (server extern)</h2>
+    <p>Aplicația nu necesită crearea unui cont clasic cu adresă de e-mail sau parolă. Accesul în Chat Live se face pe bază de poreclă (nume ales de utilizator). Atunci când folosești chat-ul, serverul procesează:</p>
+    <ul>
+      <li>porecla aleasă, mesajele trimise, preferințele muzicale și reacțiile;</li>
+      <li>mesajele vocale (stocate temporar și șterse automat după 24 de ore);</li>
+      <li>adresa IP, data/ora conectării și jurnale tehnice — utilizate <strong>strict pentru securitate, prevenirea abuzurilor, moderare și aplicarea restricțiilor (ban/multi-IP)</strong>;</li>
+      <li>fișierele trimise prin funcția de <strong>Transfer (până la 10 GB)</strong> și cele încărcate în <strong>Dosarele partajate (până la 10 GB, cu aprobarea administratorului)</strong>, care sunt stocate pe server conform regulilor comunității.</li>
+    </ul>
+    <p><strong>Perioade de retenție:</strong> jurnalele de cuvinte interzise sunt păstrate până la 30 de zile, clasamentele muzicale până la 3 luni, jurnalul de audit al moderatorilor până la 6 luni, iar copiile de siguranță automate până la 14 zile. Poți solicita oricând ștergerea mesajelor sau a fișierelor proprii prin e-mail.</p>
+
+    <h2>6. Reclame, plăți și partajarea datelor</h2>
+    <p>Aplicația <strong>nu conține reclame</strong>, <strong>nu include plăți în aplicație</strong> și <strong>nu vinde, nu închiriază și nu partajează datele tale cu terți</strong> în scopuri comerciale sau de marketing. Linkul către WhatsApp este folosit exclusiv pentru contact direct cu studioul (dedicații și preferințe muzicale).</p>
+
+    <h2>7. Securitatea datelor</h2>
+    <p>Toate conexiunile dintre aplicație și serverele Haimana Radio (stream audio, video, status și chat) sunt criptate prin protocolul <strong>HTTPS</strong>. Aplicația încarcă biblioteca <code>hls.js</code> dintr-o rețea CDN publică (<em>cdn.jsdelivr.net</em>) pentru redarea fluxurilor video HLS.</p>
+
+    <h2>8. Drepturile tale (GDPR)</h2>
+    <p>Ai dreptul de a solicita accesul la datele tale, rectificarea, restricționarea prelucrării sau ștergerea datelor asociate activității tale în chat/server, trimițând un e-mail la <a href="mailto:radiohaimana@gmail.com">radiohaimana@gmail.com</a>.</p>
+
+    <h2>9. Modificări ale acestei politici</h2>
+    <p>Putem actualiza periodic această politică pentru a reflecta modificări ale aplicației sau cerințe legale. Versiunea actualizată va fi publicată întotdeauna pe această pagină.</p>
+
+    <a href="https://haimanaradio.go.ro" class="back-link">← Înapoi la Haimana Radio</a>
+  </div>
+</body>
+</html>
